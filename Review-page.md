@@ -2,13 +2,12 @@
 
 ### Front-end:
 
-When the user wants to add a review to a particular book, the user will click on ‘Add Review’ button then the user will be redirected to the review page. 
-We will be creating a Jinja template for reviews where we will retrieve an object from the books page that contains ISBN number, title, author of the book, average rating. 
+When the user wants to add a review to a particular book, he can add his review in the review section. 
+We will be creating a Jinja template for reviews where review page contains ISBN number, title, author of the book, average rating. 
 
 ### Server-side:
 
-Firstly, we will check if the user has given any review earlier for that particular book. If the user doesn’t review the book earlier, he/she will be redirected to the review page to give the review. 
-We will write a query in the database to check whether the user has given any review to that particular book. We will implement this entire using Python, Flask, SQLAlchemy.
+Firstly, we will check if the user has given any review earlier for that particular book. If the user doesn’t review the book earlier, then he can review the book. If review was given then he will displayed with a message that "You reviewed this book!" and entire review section is hidden. We will write a query in the database to check whether the user has given any review to that particular book. We will implement this entire using Python, Flask, SQLAlchemy.
 
 ### Database Model:
 
